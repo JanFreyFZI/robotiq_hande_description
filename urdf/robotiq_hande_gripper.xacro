@@ -49,8 +49,8 @@
     />
 
     <!-- Robotiq Hand-E specs -->
-    <!--  + Height added by the IO coupler: 11.0mm -->
-    <!--  + Height added by the Hand-E: 99.0mm -->
+    <!--  + Height added by the IO coupler 11.0mm -->
+    <!--  + Height added by the Hand-E 99.0mm -->
     <!--  + Coupler mass includes the bolts -->
 
     <xacro:arg name="coupler_height" default="0.011"/>
